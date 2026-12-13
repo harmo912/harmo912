@@ -16,9 +16,14 @@
 
 <img src="./assets/s-about.svg" alt="Qui je suis" width="100%"/>
 
-Je suis de Cotonou et je travaille des deux côtés de la barrière : développeur full stack quand il faut construire, analyste cybersécurité et joueur de CTF quand il faut comprendre comment ça casse. Ma spécialité, c'est le forensic numérique. Logs, captures réseau, dumps mémoire, images disque : je remonte le fil jusqu'à savoir ce qui s'est vraiment passé.
+Développeur full stack, analyste cybersécurité et ingénieur réseaux, je suis basé à Cotonou. Je construis des applications web et mobiles en freelance depuis environ trois ans, et je travaille en parallèle sur la sécurité : analyse de vulnérabilités, tests d'intrusion en environnement de labo, durcissement de systèmes, sécurité réseau et forensic numérique, qui est ma spécialité.
 
-Finaliste du HackerLab Bénin 2026, je m'entraîne sur Root-Me, TryHackMe et HackTheBox. En freelance, je livre des applications web et mobiles avec le réflexe sécurité dès la conception. Licence en Réseaux Informatiques et SI.
+Mon idée est simple : quand on sait construire une application et comprendre comment elle se fait attaquer, on la construit mieux.
+
+- 🎓 Licence en Réseaux Informatiques et SI
+- 🏁 CTF régulier sur Root-Me, TryHackMe et HackTheBox, finaliste du HackerLab Bénin 2026
+- 💼 Freelance, ouvert aux opportunités
+- 🌍 Langues : Français · English
 
 <div align="center">
 
@@ -150,9 +155,14 @@ Finaliste du HackerLab Bénin 2026, je m'entraîne sur Root-Me, TryHackMe et Hac
 
 <br/>
 
-I'm based in Cotonou, Benin, and I work on both sides of the fence: full stack developer when something needs building, cybersecurity analyst and CTF player when something needs to be understood. My specialty is digital forensics. Logs, packet captures, memory dumps, disk images: I follow the trail until I know what really happened.
+Full stack developer, cybersecurity analyst and network engineer based in Cotonou, Benin. I've been building web and mobile applications as a freelancer for about three years, and I work on security alongside: vulnerability analysis, lab-based penetration testing, system hardening, network security and digital forensics, which is my specialty.
 
-HackerLab Benin 2026 finalist, I train on Root-Me, TryHackMe and HackTheBox. As a freelancer, I deliver web and mobile applications with security in mind from day one. Bachelor's degree in Computer Networks and Information Systems.
+My idea is simple: when you know how to build an application and how it gets attacked, you build it better.
+
+- 🎓 Bachelor's degree in Computer Networks and Information Systems
+- 🏁 Regular CTF player on Root-Me, TryHackMe and HackTheBox, HackerLab Benin 2026 finalist
+- 💼 Freelance, open to opportunities
+- 🌍 Languages: French · English
 
 | Cybersecurity | Development |
 |---|---|
