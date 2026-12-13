@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 46" width="1200" height="46">
+<rect width="1200" height="46" fill="#0a0a0a"/>
+<line x1="0" y1="0.5" x2="1200" y2="0.5" stroke="#dc143c" stroke-opacity=".6"/>
+<line x1="0" y1="45.5" x2="1200" y2="45.5" stroke="#222"/>
+<g><animateTransform attributeName="transform" type="translate" from="0 0" to="-1848 0" dur="41s" repeatCount="indefinite"/>
+<text x="0" y="29" font-family="'Courier New',Courier,monospace" font-size="14" fill="#fff" fill-opacity=".85" textLength="1848" lengthAdjust="spacing" xml:space="preserve">PHP   /   LARAVEL   /   NEXT.JS   /   FLUTTER   /   PYTHON   /   BASH   /   FORENSIC   /   PENTEST   /   OSINT   /   REVERSE   /   CRYPTO   /   SOC   /   RÉSEAUX   /   </text>
+<text x="1848" y="29" font-family="'Courier New',Courier,monospace" font-size="14" fill="#fff" fill-opacity=".85" textLength="1848" lengthAdjust="spacing" xml:space="preserve">PHP   /   LARAVEL   /   NEXT.JS   /   FLUTTER   /   PYTHON   /   BASH   /   FORENSIC   /   PENTEST   /   OSINT   /   REVERSE   /   CRYPTO   /   SOC   /   RÉSEAUX   /   </text>
+</g></svg>

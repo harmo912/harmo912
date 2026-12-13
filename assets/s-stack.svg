@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 92" width="1200" height="92">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#dc143c" stop-opacity="0"/><stop offset="1" stop-color="#dc143c"/></linearGradient></defs>
+<rect width="1200" height="92" fill="#0a0a0a"/>
+<rect x="0" y="0" width="6" height="80" fill="#dc143c"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></rect>
+<text x="36" y="62" font-family="'Arial Black',Impact,Arial,sans-serif" font-size="40" fill="#fff">Ce que je maîtrise<animateTransform attributeName="transform" type="translate" values="0 0;0 0;4 0;-3 0;0 0" keyTimes="0;0.93;0.95;0.97;1" dur="6s" repeatCount="indefinite"/></text>
+<text x="1176" y="30" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="12" fill="#9a9a9a">outils</text>
+<rect x="0" y="90" width="1200" height="1" fill="#222"/>
+<rect x="-240" y="89" width="240" height="3" fill="url(#g)"><animate attributeName="x" from="-240" to="1200" dur="3.6s" repeatCount="indefinite"/></rect>
+</svg>
