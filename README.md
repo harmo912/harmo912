@@ -125,7 +125,6 @@ Finaliste du HackerLab Bénin 2026, je m'entraîne sur Root-Me, TryHackMe et Hac
 
 <img src="https://streak-stats.demolab.com?user=harmo912&hide_border=true&background=0a0a0a&ring=dc143c&fire=dc143c&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=dc143c&sideLabels=9a9a9a&dates=9a9a9a&border=222222&stroke=222222" width="95%" alt="Série de contributions"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harmo912&bg_color=0a0a0a&color=ffffff&line=dc143c&point=ffffff&area=true&area_color=dc143c&hide_border=true&title_color=dc143c" width="95%" alt="Graphique d'activité"/>
 
 <img src="https://raw.githubusercontent.com/harmo912/harmo912/output/github-snake-dark.svg" width="95%" alt="Snake des contributions"/>
 
