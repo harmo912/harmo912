@@ -120,6 +120,10 @@ Mon idée est simple : quand on sait construire une application et comprendre co
 | BeninStay | Location de chambres et d'hôtels pour voyageurs et expatriés | Laravel, Next.js, MySQL | En cours |
 
 <br/>
+## SecAnalyzer912
+Mon outil d'audit de surface web en ligne de commande : TLS, en-têtes, cookies, technologies et CVE interrogées en direct.
+
+➡️ [Voir le projet](https://github.com/harmo912/SecAnalyzer912)
 
 <img src="./assets/s-stats.svg" alt="Activité" width="100%"/>
 
